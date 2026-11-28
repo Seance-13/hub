@@ -37,4 +37,3 @@ Two Golden Rules for Shared / Browser-Only Devices
 1. Always Commit Before Closing the Tab: In Codespaces or cloud builders, tell the AI at the end of every session: "Save all changes and push to my GitHub repository." That way, if you close the browser or switch computers, nothing is lost.
 2. Keep a HANDOFF.md File in Your Repo: Whenever you switch from one free AI to another, end your prompt with: "Write a short summary of what works and what needs to be built next in HANDOFF.md." Your next free AI simply reads that file and picks up right where the last one stopped.
 Would you like me to walk you through setting up your first GitHub repository + Codespace step-by-step, or generate the exact starter prompt for the app you want to build?
-# hub
