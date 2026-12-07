@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#244d42">
+  <meta name="description" content="Group learning sheets for Momentum for Health Crisis Residential: Cognitive Distortions and Urge Surfing.">
+  <title>MCR · Group learning sheets</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-icon" aria-hidden="true">m</span><span>MCR<span class="brand-caption">Momentum for Health Crisis Residential</span></span></a>
+    <span class="header-note"><span class="status-dot"></span> Group learning sheets</span>
+    <button class="button quiet" id="print-button" type="button"><span aria-hidden="true">↗</span> Print subject</button>
+  </header>
+  <main>
+    <section class="library-intro" aria-labelledby="page-title">
+      <p class="eyebrow">MCR · GROUP LEARNING SHEETS</p>
+      <h1 id="page-title">Information to <em>come back to.</em></h1>
+      <p>Review the subjects covered in groups at Momentum for Health Crisis Residential. Choose a subject to read the information, examples, and helpful reminders from the sheets.</p>
+    </section>
+    <div class="subject-tabs" role="tablist" aria-label="Group subjects" hidden>
+      <button type="button" role="tab" id="cognitive-tab" aria-controls="cognitive-distortions" aria-selected="true" tabindex="0">Cognitive Distortions</button>
+      <button type="button" role="tab" id="urge-tab" aria-controls="urge-surfing" aria-selected="false" tabindex="-1">Urge Surfing</button>
+    </div>
+    <div id="cognitive-distortions" class="subject-panel" role="tabpanel" aria-labelledby="cognitive-tab" tabindex="0">
+      <section class="subject-intro" aria-labelledby="cognitive-title">
+        <p class="eyebrow">UNDERSTANDING THOUGHT PATTERNS</p><h2 id="cognitive-title">Cognitive Distortions</h2>
+        <p>When we feel very sad, worried, or upset, our minds can get stuck in ways of thinking that aren’t necessarily true, but feel true in the moment. One mistake, for example, can start to feel like evidence that we “always” get things wrong.</p>
+        <p>Naming these patterns can make it easier to pause and consider a different perspective. Here are six common thinking “modes,” with examples of how they can sound and more balanced ways to look at them.</p>
+      </section>
+    <section id="patterns" class="patterns-section" aria-labelledby="patterns-title">
+      <div class="section-heading"><div><p class="eyebrow">RECOGNIZE THE PATTERN</p><h2 id="patterns-title">Six ways our minds can get stuck.</h2></div><p>These are common thinking habits, not labels for who you are. Notice what feels familiar.</p></div>
+      <div class="pattern-grid" id="pattern-grid"></div>
+      <div class="gentle-note"><span aria-hidden="true">✧</span><p><strong>You don’t have to believe every thought you have.</strong> Naming a pattern can help you pause and see it in a new way.</p></div>
+    </section>
+    <section class="reframe-guide" aria-labelledby="reframe-guide-title">
+      <p class="eyebrow">LOOKING AT A SITUATION IN A NEW WAY</p><h2 id="reframe-guide-title">Four ways to find a more balanced thought</h2>
+      <p>Reframing doesn’t mean turning a hard thought into a happy one. Try a perspective that is fairer, more flexible, and grounded in what you know.</p>
+      <div class="reframe-tips"><article><span>01</span><h3>Think of a friend</h3><p>What would you say if your best friend said this?</p></article><article><span>02</span><h3>Return to the present</h3><p>Focus on what you know in the present moment.</p></article><article><span>03</span><h3>Make room for “maybe”</h3><p>Get more flexible by brainstorming other possible explanations.</p></article><article><span>04</span><h3>Use “and”</h3><p>Balance the positives and negatives. Both things can be true.</p></article></div>
+    </section>
+    <details class="optional-practice" id="optional-practice"><summary><span><strong>Optional: write a reframe</strong><span>A private worksheet, if you’d like to try it for yourself.</span></span></summary>
+    <section class="practice-section" id="practice" aria-labelledby="practice-title">
+      <div class="practice-intro"><p class="eyebrow">OPTIONAL REFLECTION</p><h2 id="practice-title">Try a balanced thought.</h2><p>Use the ideas above to explore one thought. You can read all the group material without filling anything in.</p><div class="privacy-note"><span aria-hidden="true">◇</span><p><strong>Your space, your choice.</strong><br>Nothing is sent to a server. Writing stays in this tab unless you choose to save it in this browser or download it. Browser copies are not password protected; clear them on shared devices.</p></div></div>
+      <form class="worksheet" id="worksheet">
+        <div class="worksheet-top"><span class="eyebrow">YOUR REFRAMING WORKSHEET</span><span class="worksheet-tag">One thought at a time</span></div>
+        <label for="pattern"><span class="step-number">1</span> Notice the thinking pattern</label><select id="pattern" name="pattern"><option value="">Choose a pattern (optional)</option></select>
+        <div class="selected-example" id="selected-example" hidden></div>
+        <label for="thought"><span class="step-number">2</span> What thought is on your mind?</label><textarea id="thought" name="thought" rows="3" placeholder="I’m noticing the thought that…"></textarea>
+        <label for="perspective"><span class="step-number">3</span> Make space for another perspective</label><p class="field-hint" id="perspective-hint">What do you know for sure? What else might be true?</p><textarea id="perspective" name="perspective" rows="3" aria-describedby="perspective-hint" placeholder="Another way to look at this might be…"></textarea>
+        <label for="balanced"><span class="step-number">4</span> Write a more balanced thought</label><textarea id="balanced" name="balanced" rows="3" placeholder="A kinder, more balanced thought is…"></textarea>
+        <div class="worksheet-actions"><button class="button primary" type="submit">Save in this browser <span aria-hidden="true">✓</span></button><button class="button secondary" type="button" id="download-button">Download</button></div><div class="worksheet-bottom"><p id="save-status" role="status" aria-live="polite">Not saved. Only in this tab.</p><button class="text-button" type="button" id="clear-button">Clear worksheet</button></div>
+      </form>
+    </section>
+    </details>
+    </div>
+    <section class="urge-section subject-panel" id="urge-surfing" role="tabpanel" aria-labelledby="urge-tab" tabindex="0">
+      <div class="section-heading"><div><p class="eyebrow">NOTICE THE URGE. RIDE THE WAVE.</p><h2 id="urge-title">Urge Surfing</h2></div><p>An urge is a feeling, not a “must.” You can feel it without acting on it.</p></div>
+      <p class="urge-introduction">Urge surfing is a technique for managing unwanted behaviors. Rather than giving in to an urge, practice riding it out like a surfer riding a wave. Urges can rise, peak, and fade. This skill can help with urges related to drug or alcohol use, anger, gambling, and other unwanted behaviors.</p>
+      <figure class="wave-figure" aria-labelledby="wave-caption">
+        <div class="wave-heading"><span class="eyebrow">THE SHAPE OF AN URGE</span><span>Explore each stage below</span></div>
+        <svg class="urge-wave" viewBox="0 0 900 255" role="img" aria-labelledby="wave-title wave-description">
+          <title id="wave-title">An urge can rise and fall like a wave</title><desc id="wave-description">Intensity of urge is on the vertical axis and time is on the horizontal axis. A curve rises from a trigger, reaches a peak, and falls. This is an illustration, not a fixed timeline.</desc>
+          <defs><linearGradient id="wave-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#91ad9b" stop-opacity=".65"/><stop offset="1" stop-color="#dfe9df" stop-opacity=".35"/></linearGradient></defs>
+          <path d="M65 25V215H870" class="wave-axis"/><path d="m61 32 4-8 4 8m793 179 8 4-8 4" class="wave-axis"/>
+          <path d="M80 201C210 190 268 115 350 75S475 28 520 52 690 175 850 202L850 214H80Z" fill="url(#wave-fill)"/>
+          <path d="M80 201C210 190 268 115 350 75S475 28 520 52 690 175 850 202" class="wave-curve"/>
+          <g class="wave-point is-current" data-wave-stage="trigger"><circle cx="125" cy="194" r="7"/><text x="125" y="173">Trigger</text></g>
+          <g class="wave-point" data-wave-stage="rise"><circle cx="310" cy="98" r="7"/><text x="292" y="74">Rise</text></g>
+          <g class="wave-point" data-wave-stage="peak"><circle cx="470" cy="39" r="7"/><text x="470" y="19">Peak</text></g>
+          <g class="wave-point" data-wave-stage="fall"><circle cx="690" cy="143" r="7"/><text x="710" y="121">Fall</text></g>
+          <text x="465" y="248" class="axis-label">TIME</text><text transform="translate(23 132) rotate(-90)" class="axis-label">INTENSITY OF URGE</text>
+        </svg>
+        <figcaption id="wave-caption">A wave, not a deadline. Urges vary in intensity and duration; this picture does not predict when yours will pass.</figcaption>
+        <div class="wave-stages" role="group" aria-label="Explore the stages of an urge">
+          <button type="button" class="wave-stage" data-stage="trigger" aria-pressed="true" aria-controls="wave-guidance"><span>01 · TRIGGER</span>A person, place, thought, feeling, or something else brings on an urge.</button>
+          <button type="button" class="wave-stage" data-stage="rise" aria-pressed="false" aria-controls="wave-guidance"><span>02 · RISE</span>The urge becomes more intense. This may happen gradually or very suddenly.</button>
+          <button type="button" class="wave-stage" data-stage="peak" aria-pressed="false" aria-controls="wave-guidance"><span>03 · PEAK</span>The urge reaches its most intense point. It may feel as if it will never go away.</button>
+          <button type="button" class="wave-stage" data-stage="fall" aria-pressed="false" aria-controls="wave-guidance"><span>04 · FALL</span>The urge loses intensity and eventually fades away.</button>
+        </div>
+        <p class="wave-guidance" id="wave-guidance" role="status" aria-live="polite" aria-atomic="true"><strong>Trigger · Acknowledge it.</strong> “I’m noticing that I’m having an urge.”</p>
+      </figure>
+      <div class="surf-practice">
+        <div class="surf-steps"><p class="eyebrow">HOW TO PRACTICE</p><h3>Stay curious, not critical.</h3><ol><li><strong>Acknowledge you are having an urge.</strong><p>Simply notice it and name what is happening.</p></li><li><strong>Notice your thoughts and feelings.</strong><p>You don’t have to change or suppress them. It is normal to feel some discomfort during an urge.</p></li><li><strong>Remind yourself…</strong><p>Having an urge does not mean you have to act on it. Try one of the reminders alongside these steps.</p></li></ol></div>
+        <aside class="surf-reminders" aria-labelledby="reminders-title"><p class="eyebrow">SOMETHING TO COME BACK TO</p><h3 id="reminders-title">An urge is not an instruction.</h3><ul><li>It is okay to have urges. They are natural reactions to addictions and habits.</li><li>An urge is a feeling, not a “must.” I can have this feeling and choose not to act.</li><li>Some discomfort is okay. I don’t have to change it.</li><li>An urge is temporary. Like any other feeling, it will pass on its own.</li></ul></aside>
+      </div>
+      <div class="surf-skills" aria-labelledby="skills-title"><h3 id="skills-title">Other skills to support you</h3><div class="skill-grid"><article><span class="eyebrow">PREPARE FOR THE WAVE</span><h4>Managing triggers</h4><p>Use coping skills to reduce the power of triggers. Know your triggers ahead of time, and have a strategy or skill prepared for each one.</p><p class="skill-examples"><strong>Try:</strong> deep breathing if stressed, eating if hungry, or leaving a location if it is high risk.</p></article><article><span class="eyebrow">GIVE YOURSELF SOME SPACE</span><h4>Delay &amp; distraction</h4><p>Do something to take your mind off the urge. Every minute you delay increases the chance of the urge weakening on its own.</p><p class="skill-examples"><strong>Try:</strong> going for a walk, listening to music, calling a friend, reading a book, or practicing a hobby.</p></article></div></div>
+      <p class="surf-safety"><strong>A note on safety:</strong> You don’t have to handle an urge alone. Seek support if it feels unmanageable. Urge surfing is not a substitute for medical care for withdrawal or urgent help if you may harm yourself or someone else.</p>
+      <p class="surf-source">Adapted from “Urge Surfing,” © 2021 Therapist Aid LLC. Provided by TherapistAid.com. Diagram redrawn for this app; stage prompts and safety note added for the app.</p>
+    </section>
+  </main>
+  <footer><div><a class="footer-brand" href="#">MCR <span>· Momentum for Health Crisis Residential</span></a><p>A personal reference for group materials, not an official program website.<br>An educational tool, not a diagnosis or a substitute for therapy.<br>These exercises work best with guidance from a mental health professional.</p></div><p class="attribution">“Cognitive Distortions” © 2025 Choosing Therapy, Inc. All rights reserved.<br>“Urge Surfing” © 2021 Therapist Aid LLC. Provided by TherapistAid.com.<br>Adapted from the printed sheets. Red handwriting is not included.</p></footer>
+  <dialog id="clear-dialog" aria-labelledby="clear-title"><h2 id="clear-title">Start with a fresh page?</h2><p>This will clear your writing and delete any worksheet saved in this browser. Download a copy first if you’d like to keep it.</p><div class="dialog-actions"><button type="button" class="button secondary" id="cancel-clear">Keep writing</button><button type="button" class="button primary" id="confirm-clear">Clear worksheet</button></div></dialog>
+  <noscript><p class="noscript">Enable JavaScript to view the six pattern cards, switch subject tabs, and use the optional worksheet. Urge Surfing and the reframing guide are readable below without JavaScript. Your writing is never sent to a server.</p></noscript>
+</body>
+</html>
