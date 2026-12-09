@@ -1,6 +1,6 @@
 # MCR — Momentum for Health Crisis Residential
 
-An information-first, offline-friendly reference for group subjects at Momentum for Health Crisis Residential (MCR), based on the **printed** content in the supplied “Cognitive Distortions” worksheet photos and the “Urge Surfing” sheet. Red handwritten annotations are excluded.
+An information-first, offline-friendly reference for group subjects at Momentum for Health Crisis Residential (MCR), based on the **printed** content in the supplied “Cognitive Distortions” worksheet photos the “Urge Surfing” sheet, and the supplied “How to Think Dialectically Part 1” pages. Red handwritten annotations are excluded.
 
 ## Open the app
 
@@ -16,14 +16,15 @@ Then open `/HTML%20Apps/MCR/` on that server.
 
 ## Features
 
-- Two subject tabs: **Cognitive Distortions** and **Urge Surfing**, with keyboard arrow, Home/End navigation and direct subject links (`#cognitive-distortions`, `#urge-surfing`).
+- Three subject tabs: **Cognitive Distortions**, **Urge Surfing**, and **Dialectical Thinking**, with keyboard arrow, Home/End navigation and direct subject links (`#cognitive-distortions`, `#urge-surfing`, `#dialectical-thinking`).
 - Six common cognitive distortion patterns, with their printed definitions and examples (lightly condensed for readability).
 - Reframing examples and prompts from the second worksheet, visible alongside each pattern without expanding anything.
 - An information section explaining four ways to find a more balanced thought.
 - A four-step worksheet with optional pattern selection, collapsed under **Optional: write a reframe**. Reading the subject does not require an exercise. Switching subject tabs preserves in-progress writing; previously saved browser worksheets are still supported.
 - An urge-surfing section with a redrawn wave diagram, four selectable stages and self-paced prompts, practice steps, four reminders, trigger-management strategies, and delay/distraction ideas. The stages are illustrative, not a timer or prediction; no urge data is collected or saved.
+- Eight strategies and examples from the first pillar of the dialectical thinking handout.
 - Explicit **Save in this browser**, restore, text download, and confirmed clearing.
-- **Print subject** prints the currently selected subject. The optional worksheet is included only if expanded; the other subject and tab controls are omitted.
+- **Print subject** prints the currently selected subject. The optional worksheet is included only if expanded; the other subjects and tab controls are omitted.
 - Responsive layout, keyboard-accessible native controls, reduced-motion support, and no third-party dependencies.
 
 ## Privacy
