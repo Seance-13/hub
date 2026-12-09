@@ -203,7 +203,7 @@ function selectSubject(tab, { focus = false, updateHash = true } = {}) {
 }
 function subjectFromHash() {
   const hash = location.hash;
-  const tab = hash === '#urge-surfing' ? subjectTabs[1] : subjectTabs[0];
+  const tab = subjectTabs.find(item => `#${item.getAttribute('aria-controls')}` === hash) || subjectTabs[0];
   selectSubject(tab, { updateHash: false });
   if (hash === '#practice' || hash === '#optional-practice') document.querySelector('#optional-practice').open = true;
 }
